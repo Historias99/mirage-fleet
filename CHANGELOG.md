@@ -2,3 +2,4 @@
 
 - 2023-02-16: document deployment steps
 - 2023-02-17: optimize tokenURI loop
+- 2023-02-20: add pinata upload helper
