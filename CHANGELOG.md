@@ -4,3 +4,4 @@
 - 2023-02-17: optimize tokenURI loop
 - 2023-02-20: add pinata upload helper
 - 2023-03-01: optimize tokenURI loop
+- 2023-03-02: add security notes
