@@ -7,3 +7,4 @@
 - 2023-03-02: add security notes
 - 2023-03-03: update contract compiler
 - 2023-03-04: add batch mint support
+- 2023-03-08: add security notes
