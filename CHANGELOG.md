@@ -10,3 +10,4 @@
 - 2023-03-08: add security notes
 - 2023-03-08: add metadata generation script
 - 2023-03-10: add events for tracking
+- 2023-03-11: add .env.example
