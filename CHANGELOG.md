@@ -11,3 +11,4 @@
 - 2023-03-08: add metadata generation script
 - 2023-03-10: add events for tracking
 - 2023-03-11: add .env.example
+- 2023-03-13: refactor contract for gas efficiency
